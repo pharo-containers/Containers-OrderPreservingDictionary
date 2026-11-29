@@ -1,21 +1,17 @@
 # Containers-OrderPreservingDictionary
+
+[![CI](https://github.com/pharo-containers/Containers-OrderPreservingDictionary/actions/workflows/CI.yml/badge.svg)](https://github.com/pharo-containers/Containers-OrderPreservingDictionary/actions/workflows/CI.yml)
+![Pharo](https://img.shields.io/badge/Pharo-13%20%7C%2014%20%7C%2015-blue)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 An implementation of multiple dictionaries preserving the order of addition of elements.
-
-
-![https://github.com/pharo-containers/Containers-OrderPreservingDictionary/workflows/currentStablePharo/badge.svg](https://github.com/pharo-containers/Containers-OrderPreservingDictionary/workflows/currentStablePharo/badge.svg)
-![https://github.com/pharo-containers/Containers-OrderPreservingDictionary/workflows/matrix/badge.svg](https://github.com/pharo-containers/Containers-OrderPreservingDictionary/workflows/matrix/badge.svg)
-[![Coverage Status](https://coveralls.io/repos/github//Ducasse/Containers-OrderPreservingDictionary/badge.svg?branch=master)](https://coveralls.io/github//Ducasse/Containers-OrderPreservingDictionary?branch=master)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)]()
-
-
-
 
 ## Loading
 
 ```
 Metacello new
    baseline: 'ContainersOrderPreservingDictionary';
-   repository: 'github://pharo-containers/Containers-OrderPreservingDictionary';
+   repository: 'github://pharo-containers/Containers-OrderPreservingDictionary:v1.0.0/';
    load.
 ```
 
@@ -24,7 +20,7 @@ Metacello new
 ```
 spec 
    baseline: 'ContainersOrderPreservingDictionary' 
-   with: [ spec repository: 'github://pharo-containers/Containers-OrderPreservingDictionary/src' ].
+   with: [ spec repository: 'github://pharo-containers/Containers-OrderPreservingDictionary:v1.0.0/' ].
 ```
 
 ## History
